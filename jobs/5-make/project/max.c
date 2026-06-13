@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "min.h"
+#include "max.h"
 
 int max(int a, int b)
 {
