@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <pthread.h>
 
-#define TERMS 10000000
+#define TERMS 1000000
 #define CORES 4
 
 struct param

@@ -1,0 +1,15 @@
+total 68
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye  1262  6月 13 17:07 cmd.c
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye   232  6月 13 17:07 cmd.h
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye  3232  6月 13 16:56 cmd.o
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye     9  6月 19 20:22 input.txt
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye    76  6月 13 16:58 log.txt
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye   758  6月 13 17:07 main.c
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye  2640  6月 13 16:56 main.o
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye   262  6月 13 17:07 Makefile
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye     9  6月 19 20:23 output.txt
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye     0  6月 19 20:23 out.txt
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye  1113  6月 13 17:07 parse.c
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye   152  6月 13 17:07 parse.h
+-rw-rw-r-- 1 162310212_Lvhaiye 162310212_Lvhaiye  2728  6月 13 16:56 parse.o
+-rwxrwxr-x 1 162310212_Lvhaiye 162310212_Lvhaiye 17096  6月 13 16:56 sh
